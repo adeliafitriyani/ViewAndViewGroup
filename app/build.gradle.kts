@@ -7,6 +7,7 @@ android {
     namespace = "id.ac.polbeng.adelia.viewandviewgroup"
     compileSdk = 36
 
+
     defaultConfig {
         applicationId = "id.ac.polbeng.adelia.viewandviewgroup"
         minSdk = 24
